@@ -1,0 +1,3 @@
+# Hatırla360 App-ads.txt
+# Bu dosya reklam dolandırıcılığını önler ve AdMob doğrulaması için gereklidir
+google.com, pub-7195877774766680, DIRECT, f08c47fec0942fa0
